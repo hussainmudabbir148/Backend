@@ -2,19 +2,19 @@
   "name": "backend-course",
   "version": "1.0.0",
   "description": "a backend course",
- "type": "module",
+  "type": "module",
   "keywords": [
     "javascript",
     "backend"
   ],
   "license": "ISC",
   "author": "mudabbir hussain",
-  
   "main": "index.js",
   "scripts": {
     "test": "nodemon src/index.js "
-      },
+  },
   "devDependencies": {
-    "nodemon": "^3.1.15"
+    "nodemon": "^3.1.15",
+    "prettier": "^3.10.3"
   }
 }
